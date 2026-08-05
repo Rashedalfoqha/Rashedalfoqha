@@ -6,11 +6,11 @@
 
 I build web products across frontend, backend, APIs, databases, and real-time features.
 
-Currently working on a private multi-vendor e-commerce platform at **CartBuzz**. I keep company details private and focus here on work I can share.
+Currently working on a private multi-vendor e-commerce platform at **GoldenTik (formerly CartBuzz)**. I keep company details private and focus here on work I can share.
 
 - Open to remote full-stack, frontend, and backend roles
 - Available for clearly scoped freelance work
-- Arabic, English, and Turkish
+- Arabic (native), Turkish (fluent), and English (basic conversational; actively improving)
 
 <br clear="right" />
 
@@ -38,4 +38,4 @@ I use Codex, Claude, Cursor, and GLM to explore options and reduce repetitive wo
 
 Before software, I studied Islamic Arts and ornamental architecture and worked with CAD patterns. It trained my eye for structure, spacing, repetition, and precision—skills I now use to support engineering work.
 
-[LinkedIn](https://www.linkedin.com/in/rashedalfuqaha/) · [Email](mailto:rashedmohammadalfuqaha@gmail.com)
+[Portfolio](https://rashedalfouqaha.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/rashedalfuqaha/) · [Email](mailto:rashedmohammadalfuqaha@gmail.com)
