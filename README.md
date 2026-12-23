@@ -1,7 +1,7 @@
-<a href="https://rashedalfouqaha.netlify.app/"><img src="assets/banner-en.jpg" width="100%" alt="Rashed Alfuqaha, Software Engineer. I build products, platforms and developer tools, from interface to infrastructure."></a>
+<a href="https://alfoqha.com/"><img src="assets/banner-en.jpg" width="100%" alt="Rashed Alfuqaha, Software Engineer. I build products, platforms and developer tools, from interface to infrastructure."></a>
 
 <p align="center">
-  <a href="https://rashedalfouqaha.netlify.app/"><b>Portfolio</b></a> ·
+  <a href="https://alfoqha.com/"><b>Portfolio</b></a> ·
   <a href="https://www.linkedin.com/in/rashedalfuqaha/"><b>LinkedIn</b></a> ·
   <a href="mailto:rashedmohammadalfuqaha@gmail.com"><b>Email</b></a> ·
   <a href="README.ar.md"><b>العربية</b></a>
@@ -73,4 +73,4 @@ I use AI tools to explore options and cut repetitive work. I review the code, te
 
 - Open to roles in Jordan or remote from Jordan, and to relocating to the Gulf with employer sponsorship. One month's notice.
 - Available for clearly scoped freelance work.
-- Arabic (native), Turkish (fluent), English (basic conversational).
+- Arabic (native), Turkish (fluent), English (professional working proficiency).

@@ -1,7 +1,7 @@
-<a href="https://rashedalfouqaha.netlify.app/ar"><img src="assets/banner-ar.jpg" width="100%" alt="راشد الفقهاء، مهندس برمجيات. أبني المنتجات والمنصات وأدوات المطوّرين، من الواجهة حتى البنية التحتية."></a>
+<a href="https://alfoqha.com/ar"><img src="assets/banner-ar.jpg" width="100%" alt="راشد الفقهاء، مهندس برمجيات. أبني المنتجات والمنصات وأدوات المطوّرين، من الواجهة حتى البنية التحتية."></a>
 
 <p align="center" dir="rtl">
-  <a href="https://rashedalfouqaha.netlify.app/ar"><b>معرض الأعمال</b></a> ·
+  <a href="https://alfoqha.com/ar"><b>معرض الأعمال</b></a> ·
   <a href="https://www.linkedin.com/in/rashedalfuqaha/"><b>LinkedIn</b></a> ·
   <a href="mailto:rashedmohammadalfuqaha@gmail.com"><b>البريد</b></a> ·
   <a href="README.md"><b>English</b></a>
@@ -76,5 +76,5 @@
 <ul dir="rtl">
   <li>أرحّب بفرص العمل في الأردن أو عن بُعد من الأردن، ويمكنني الانتقال إلى الخليج مع كفالة جهة العمل. مدة الإشعار شهر واحد.</li>
   <li>متاح للمشاريع الحرة محددة النطاق.</li>
-  <li>العربية (اللغة الأم)، التركية (بطلاقة)، الإنجليزية (محادثة أساسية).</li>
+  <li>العربية (اللغة الأم)، التركية (بطلاقة)، الإنجليزية (مستوى عمل مهني).</li>
 </ul>
