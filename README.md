@@ -1,9 +1,11 @@
+<p align="center">
 <a href="https://alfoqha.com/"><picture>
   <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/motion/hero-phone-en-still.webp">
   <source media="(max-width: 600px)" srcset="assets/motion/hero-phone-en.webp">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/hero-en-still.webp">
-  <img src="assets/motion/hero-en.webp" width="100%" alt="Rashed Alfuqaha, راشد الفقهاء. Software Engineer in Amman, Jordan. I build products, platforms and developer tools, from interface to infrastructure.">
+  <img src="assets/motion/hero-en.webp" width="840" alt="Rashed Alfuqaha, راشد الفقهاء. Software Engineer in Amman, Jordan. I build products, platforms and developer tools, from interface to infrastructure.">
 </picture></a>
+</p>
 
 <p align="center">
   <a href="https://alfoqha.com/"><img src="assets/motion/pill-portfolio-en.png" height="40" alt="Portfolio"></a>
@@ -19,7 +21,7 @@
 
 <h2>Selected work</h2>
 
-<p>
+<p align="center">
   <a href="https://alfoqha.com/work/pc-builders-jo/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/pc-builders-jo-en-still.webp"><img src="assets/motion/pc-builders-jo-en.webp" width="418" alt="PC Builders JO, a live store. Every part has to fit the others. The parts leave the computer case and go back in."></picture></a>
   <a href="https://alfoqha.com/work/ev-solution-jo/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/ev-solution-jo-en-still.webp"><img src="assets/motion/ev-solution-jo-en.webp" width="418" alt="EV Solution JO, delivered. From the connector to the operator's screen. The charging cable goes to the car and back."></picture></a>
   <a href="https://alfoqha.com/work/booster-icon-system/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/booster-icon-system-en-still.webp"><img src="assets/motion/booster-icon-system-en.webp" width="418" alt="Booster Icon System, an independent project. 25,396 SVG files, one pipeline. Eight icons turn from one style to the next."></picture></a>
@@ -31,7 +33,7 @@
 <p>Open a project for what I built and how.</p>
 
 <details>
-<summary><b>PC Builders JO</b> <sub>freelance, live store</sub></summary>
+<summary><b>PC Builders JO</b> · freelance, live store</summary>
 <p>An Arabic and English store with thousands of hardware products, an interactive PC builder, and the admin and operations work behind it.</p>
 <p>I was responsible for the interface, the compatibility rules, the admin tools, catalogue synchronisation and deployment.</p>
 <ul>
@@ -43,7 +45,7 @@
 </details>
 
 <details>
-<summary><b>EV Solution JO</b> <sub>independent, delivered</sub></summary>
+<summary><b>EV Solution JO</b> · independent, delivered</summary>
 <p>An electric vehicle charging platform I built end-to-end: the interface, the backend and the data layer.</p>
 <ul>
   <li>Live monitoring at two levels: the station, and a single car's charging session</li>
@@ -54,7 +56,7 @@
 </details>
 
 <details>
-<summary><b>Booster Icon System</b> <sub>developer tool, private code</sub></summary>
+<summary><b>Booster Icon System</b> · developer tool, private code</summary>
 <p>A TypeScript pipeline that validates and packages 25,396 SVG files across 4,154 icon names and seven styles.</p>
 <ul>
   <li>Checks the files, optimises them with SVGO and organises them by name and style</li>
@@ -65,7 +67,7 @@
 </details>
 
 <details>
-<summary><b>Figma Design Intelligence Plugin</b> <sub>developer tool, private code</sub></summary>
+<summary><b>Figma Design Intelligence Plugin</b> · developer tool, private code</summary>
 <p>A Figma plugin that turns a design into a folder a developer or a coding agent can build from. It writes down every screen, the shared components, how screens connect, what moves between them, and what the design leaves open.</p>
 <p>Three coding agents each got the folder of one sample design and nothing else. They rebuilt 18 screens, and on 17 of them fewer than 1 pixel in 1,000 differed from the original.</p>
 <ul>
@@ -78,7 +80,7 @@
 </details>
 
 <details>
-<summary><b>Tickln</b> <sub>team project</sub></summary>
+<summary><b>Tickln</b> · team project</summary>
 <p>A shared task board built by a team of two. When one person moves a task, it moves on everyone's screen, also after a lost connection.</p>
 <ul>
   <li>Every change is saved with a numbered event, so a screen that missed something asks for exactly that</li>
@@ -91,7 +93,7 @@
 </details>
 
 <details>
-<summary><b>Cyber Trick</b> <sub>Under Development</sub></summary>
+<summary><b>Cyber Trick</b> · Under Development</summary>
 <p>A developer security tool meant to review changes locally, before the first push. The goal is security feedback while the change is still on your machine, with private source code under your control.</p>
 <p><sub>Under Development. It has not been released, and the picture is an illustrative concept with an invented key.</sub></p>
 <p><a href="https://alfoqha.com/work/cyber-trick/"><b>Read the case study</b></a></p>
@@ -103,7 +105,7 @@
 
 <h2>What I work with</h2>
 
-<img src="assets/motion/tools.svg" width="100%" alt="The tools I work with, passing slowly in two lines. The full list is below.">
+<p align="center"><img src="assets/motion/tools.svg" width="840" alt="The tools I work with, passing slowly in two lines. The full list is below."></p>
 
 <ul>
   <li><b>Interfaces:</b> TypeScript, React, Next.js, Redux, Tailwind CSS, SCSS, right-to-left layouts</li>
@@ -122,4 +124,4 @@
   <li>Arabic (native), Turkish (fluent), English (professional working proficiency).</li>
 </ul>
 
-<a href="mailto:rashedmohammadalfuqaha@gmail.com"><picture><source media="(max-width: 600px)" srcset="assets/motion/contact-phone-en.png"><img src="assets/motion/contact-en.png" width="100%" alt="Tell me what you're building: rashedmohammadalfuqaha@gmail.com"></picture></a>
+<p align="center"><a href="mailto:rashedmohammadalfuqaha@gmail.com"><picture><source media="(max-width: 600px)" srcset="assets/motion/contact-phone-en.png"><img src="assets/motion/contact-en.png" width="840" alt="Tell me what you're building: rashedmohammadalfuqaha@gmail.com"></picture></a></p>
