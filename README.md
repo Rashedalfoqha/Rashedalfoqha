@@ -88,7 +88,7 @@
   <li>Tasks can be moved by mouse, touch or keyboard, in English and Arabic</li>
 </ul>
 <p dir="ltr"><code>Next.js</code> <code>React</code> <code>PostgreSQL</code> <code>Socket.IO</code></p>
-<p><sub>The film shows the second version, which is not online yet. The people and tasks in it are made up.</sub></p>
+<p><sub>This describes the second version, which is not online yet. In the team repository it waits in open pull requests, and the main branch still holds the first version. The people and tasks in the picture are made up.</sub></p>
 <p><a href="https://alfoqha.com/work/tickln/"><b>Read the case study</b></a> · <a href="https://github.com/Not2Null/NotNullBoards"><b>Team repository</b></a></p>
 </details>
 
