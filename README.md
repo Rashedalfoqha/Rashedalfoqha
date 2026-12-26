@@ -69,7 +69,7 @@
 <details>
 <summary><b>Figma Design Intelligence Plugin</b> · developer tool, private code</summary>
 <p>A Figma plugin that turns a design into a folder a developer or a coding agent can build from. It writes down every screen, the shared components, how screens connect, what moves between them, and what the design leaves open.</p>
-<p>Three coding agents each got the folder of one sample design and nothing else. They rebuilt 18 screens, and on 17 of them fewer than 1 pixel in 1,000 differed from the original.</p>
+<p>Three coding agents each got the folder of one sample design and nothing else. They rebuilt 18 screens, and on 17 of them fewer than 1 pixel in 1,000 differed from the original. The weakest screen differed in 1.76% of its pixels.</p>
 <ul>
   <li>A guide for people in English or Arabic, and separate files for coding agents</li>
   <li>It never edits the design and uses no network</li>
