@@ -1,13 +1,13 @@
-<a href="https://alfoqha.com/ar"><img src="assets/banner-ar.jpg" width="100%" alt="راشد الفقهاء، مهندس برمجيات. أبني المنتجات والمنصات وأدوات المطوّرين، من الواجهة حتى البنية التحتية."></a>
+<a href="https://alfoqha.com/ar/"><img src="assets/banner-ar.jpg" width="100%" alt="راشد الفقهاء، مهندس برمجيات. أبني المنتجات والمنصات وأدوات المطوّرين، من الواجهة حتى البنية التحتية."></a>
 
 <p align="center" dir="rtl">
-  <a href="https://alfoqha.com/ar"><b>معرض الأعمال</b></a> ·
+  <a href="https://alfoqha.com/ar/"><b>معرض الأعمال</b></a> ·
   <a href="https://www.linkedin.com/in/rashedalfuqaha/"><b>LinkedIn</b></a> ·
   <a href="mailto:rashedmohammadalfuqaha@gmail.com"><b>البريد</b></a> ·
   <a href="README.md"><b>English</b></a>
 </p>
 
-<p dir="rtl">أنا مهندس برمجيات من عمّان. أعمل على المنتج كاملًا: المتطلبات، والواجهة، والـ API، وقاعدة البيانات، والنشر، ثم أراقب أداءه وأتولى صيانته بعد الإطلاق. وأصمّم بالعربية والإنجليزية من أول شاشة.</p>
+<p dir="rtl">أنا <b>راشد الفقهاء</b> (Rashed Alfuqaha)، مهندس برمجيات من عمّان. أعمل على المنتج كاملًا: المتطلبات، والواجهة، والـ API، وقاعدة البيانات، والنشر، ثم أراقب أداءه وأتولى صيانته بعد الإطلاق. وأصمّم بالعربية والإنجليزية من أول شاشة.</p>
 
 <p dir="rtl">أعمل حاليًا في <b>GoldenTik (سابقًا CartBuzz)</b> على منصة تجارة إلكترونية خاصة متعددة البائعين.</p>
 

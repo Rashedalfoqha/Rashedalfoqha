@@ -7,7 +7,7 @@
   <a href="README.ar.md"><b>العربية</b></a>
 </p>
 
-I'm a software engineer in Amman, Jordan. I work through the whole product: requirements, interface, API, database and deployment, then monitoring and maintenance after launch. I design in Arabic and English from the first screen.
+I'm **Rashed Alfuqaha** (راشد الفقهاء), a software engineer in Amman, Jordan. I work through the whole product: requirements, interface, API, database and deployment, then monitoring and maintenance after launch. I design in Arabic and English from the first screen.
 
 I currently work at **GoldenTik (formerly CartBuzz)** on a private multi-vendor e-commerce platform.
 
