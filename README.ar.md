@@ -1,10 +1,16 @@
-<a href="https://alfoqha.com/ar/"><img src="assets/banner-ar.jpg" width="100%" alt="راشد الفقهاء، مهندس برمجيات. أبني المنتجات والمنصات وأدوات المطوّرين، من الواجهة حتى البنية التحتية."></a>
+<a href="https://alfoqha.com/ar/"><picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/motion/hero-phone-ar-still.webp">
+  <source media="(max-width: 600px)" srcset="assets/motion/hero-phone-ar.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/hero-ar-still.webp">
+  <img src="assets/motion/hero-ar.webp" width="100%" alt="راشد الفقهاء، Rashed Alfuqaha. مهندس برمجيات من عمّان، الأردن. أبني المنتجات والمنصات وأدوات المطوّرين، من الواجهة حتى البنية التحتية.">
+</picture></a>
 
 <p align="center" dir="rtl">
-  <a href="https://alfoqha.com/ar/"><b>معرض الأعمال</b></a> ·
-  <a href="https://www.linkedin.com/in/rashedalfuqaha/"><b>LinkedIn</b></a> ·
-  <a href="mailto:rashedmohammadalfuqaha@gmail.com"><b>البريد</b></a> ·
-  <a href="README.md"><b>English</b></a>
+  <a href="https://alfoqha.com/ar/"><img src="assets/motion/pill-portfolio-ar.png" height="40" alt="معرض الأعمال"></a>
+  <a href="https://alfoqha.com/Rashed_Alfuqaha_CV_AR.pdf"><img src="assets/motion/pill-cv-ar.png" height="40" alt="السيرة الذاتية"></a>
+  <a href="https://www.linkedin.com/in/rashedalfuqaha/"><img src="assets/motion/pill-linkedin-ar.png" height="40" alt="LinkedIn"></a>
+  <a href="mailto:rashedmohammadalfuqaha@gmail.com"><img src="assets/motion/pill-email-ar.png" height="40" alt="البريد"></a>
+  <a href="README.md"><img src="assets/motion/pill-language-ar.png" height="40" alt="English"></a>
 </p>
 
 <p dir="rtl">أنا <b>راشد الفقهاء</b> (Rashed Alfuqaha)، مهندس برمجيات من عمّان. أعمل على المنتج كاملًا: المتطلبات، والواجهة، والـ API، وقاعدة البيانات، والنشر، ثم أراقب أداءه وأتولى صيانته بعد الإطلاق. وأصمّم بالعربية والإنجليزية من أول شاشة.</p>
@@ -13,54 +19,91 @@
 
 <h2 dir="rtl">أعمال مختارة</h2>
 
-<table dir="rtl">
-  <tr>
-    <td width="50%" valign="top" dir="rtl">
-      <a href="https://pcbuildersjo.com/"><img src="assets/pc-builders-jo-ar.jpg" width="100%" alt="PC Builders JO: كل قطعة يجب أن تلائم البقية"></a>
-      <br><b><a href="https://pcbuildersjo.com/">PC Builders JO</a></b><br>
-      <sub>متجر يعمل، مشروع حر</sub><br>
-      متجر بلغتين لسوق قطع الكمبيوتر في الأردن، يضم أداة تجميع تتحقق من توافق القطع فيما بينها.
-    </td>
-    <td width="50%" valign="top" dir="rtl">
-      <a href="https://evsjo.com/"><img src="assets/ev-solution-jo-ar.jpg" width="100%" alt="EV Solution JO: من قابس الشحن إلى شاشة المشغّل"></a>
-      <br><b><a href="https://evsjo.com/">EV Solution JO</a></b><br>
-      <sub>مشروع مستقل</sub><br>
-      منصة لإدارة شحن السيارات الكهربائية بنيتها من البداية إلى النهاية: محطات وجلسات لحظية، وتقارير ولوحات تحكم.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" dir="rtl">
-      <img src="assets/figma-design-intelligence-ar.jpg" width="100%" alt="إضافة Figma Design Intelligence: ما يعرفه ملف التصميم أصلًا">
-      <br><b>Figma Design Intelligence</b><br>
-      <sub>أداة للمطوّرين، الشيفرة خاصة</sub><br>
-      إضافة لـ Figma تحوّل التصميم إلى مجلد يبني منه المطوّر أو وكيل البرمجة.
-    </td>
-    <td width="50%" valign="top" dir="rtl">
-      <img src="assets/booster-icon-system-ar.jpg" width="100%" alt="Booster Icon System: 25,396 ملف SVG وخط معالجة واحد">
-      <br><b>Booster Icon System</b><br>
-      <sub>أداة للمطوّرين، الشيفرة خاصة</sub><br>
-      خط معالجة مبني بـ TypeScript يتحقق من 25,396 ملف SVG ويحزمها، موزّعةً على 4,154 اسم أيقونة وسبعة أنماط.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" dir="rtl">
-      <a href="https://github.com/Not2Null/NotNullBoards"><img src="assets/tickln-ar.jpg" width="100%" alt="Tickln، مشروع فريق: لوحة واحدة محدّثة لدى الجميع"></a>
-      <br><b><a href="https://github.com/Not2Null/NotNullBoards">Tickln</a></b><br>
-      <sub>مشروع فريق، الشيفرة متاحة</sub><br>
-      لوحة مهام مشتركة: ينقل أحدهم مهمة فتنتقل على شاشات الجميع.
-    </td>
-    <td width="50%" valign="top" dir="rtl">
-      <img src="assets/cyber-trick-ar.jpg" width="100%" alt="سايبر تريك، قيد التطوير: راجع التعديل قبل أول رفع">
-      <br><b>سايبر تريك</b><br>
-      <sub>قيد التطوير</sub><br>
-      أداة أمان للمطوّرين، هدفها مراجعة التعديلات محليًا قبل أول رفع للشيفرة.
-    </td>
-  </tr>
-</table>
+<p dir="rtl">
+  <a href="https://alfoqha.com/ar/work/pc-builders-jo/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/pc-builders-jo-ar-still.webp"><img src="assets/motion/pc-builders-jo-ar.webp" width="418" alt="PC Builders JO، متجر يعمل حاليًا. كل قطعة يجب أن تلائم البقية. تخرج القطع من صندوق الكمبيوتر ثم تعود إليه."></picture></a>
+  <a href="https://alfoqha.com/ar/work/ev-solution-jo/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/ev-solution-jo-ar-still.webp"><img src="assets/motion/ev-solution-jo-ar.webp" width="418" alt="EV Solution JO، تم التسليم. من قابس الشحن إلى شاشة المشغّل. يصل كابل الشحن إلى السيارة ثم يعود."></picture></a>
+  <a href="https://alfoqha.com/ar/work/booster-icon-system/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/booster-icon-system-ar-still.webp"><img src="assets/motion/booster-icon-system-ar.webp" width="418" alt="Booster Icon System، مشروع مستقل. 25,396 ملف SVG وخط معالجة واحد. ثماني أيقونات تنتقل من نمط إلى آخر."></picture></a>
+  <a href="https://alfoqha.com/ar/work/figma-design-intelligence/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/figma-design-intelligence-ar-still.webp"><img src="assets/motion/figma-design-intelligence-ar.webp" width="418" alt="إضافة Figma Design Intelligence، مشروع مستقل. ما يعرفه ملف التصميم أصلًا. ضغطة على الزر تقود إلى الشاشة التالية."></picture></a>
+  <a href="https://alfoqha.com/ar/work/tickln/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/tickln-ar-still.webp"><img src="assets/motion/tickln-ar.webp" width="418" alt="Tickln، مشروع جماعي. لوحة واحدة محدّثة لدى الجميع. مهمة تُنقل على شاشة فتنتقل على الأخرى."></picture></a>
+  <a href="https://alfoqha.com/ar/work/cyber-trick/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/cyber-trick-ar-still.webp"><img src="assets/motion/cyber-trick-ar.webp" width="418" alt="سايبر تريك، قيد التطوير. راجع التعديل قبل أول رفع. رسم توضيحي: خط يقرأ ملفًا ويقف عند مفتاح مخترع."></picture></a>
+</p>
+
+<p dir="rtl">افتح أي مشروع لترى ما بنيته وكيف.</p>
+
+<details dir="rtl">
+<summary><b>PC Builders JO</b> <sub>مشروع حر، متجر يعمل</sub></summary>
+<p>متجر بالعربية والإنجليزية يضم آلاف منتجات العتاد، وأداة تفاعلية لتجميع أجهزة الكمبيوتر، إلى جانب الأعمال الإدارية والتشغيلية التي يقوم عليها.</p>
+<p>تولّيت الواجهة، وقواعد التوافق، ولوحة الإدارة، ومزامنة الكتالوج، والنشر.</p>
+<ul>
+  <li>تتحقق أداة التجميع من التوافق في أثناء اختيار القطع: مقبس المعالج واللوحة الأم، وذاكرة DDR4 أو DDR5، والتبريد</li>
+  <li>مقارنة المنتجات وقائمة الرغبات وسلة الشراء والدفع عند الاستلام</li>
+  <li>مزامنة الكتالوج وإدارة المخزون والأسعار</li>
+</ul>
+<p><a href="https://pcbuildersjo.com/"><b>زيارة المتجر</b></a> · <a href="https://alfoqha.com/ar/work/pc-builders-jo/"><b>قراءة دراسة الحالة</b></a></p>
+</details>
+
+<details dir="rtl">
+<summary><b>EV Solution JO</b> <sub>مشروع مستقل، تم التسليم</sub></summary>
+<p>منصة لإدارة شحن السيارات الكهربائية بنيتها من البداية إلى النهاية: الواجهة، والخدمات الخلفية، وطبقة البيانات.</p>
+<ul>
+  <li>مراقبة لحظية على مستويين: المحطة، وجلسة شحن سيارة واحدة</li>
+  <li>تقارير ولوحات تحكم إدارية لمراجعة التشغيل</li>
+</ul>
+<p dir="ltr" align="right"><code>React</code> <code>Node.js</code> <code>MongoDB</code> <code>PostgreSQL</code></p>
+<p><a href="https://evsjo.com/"><b>زيارة evsjo.com</b></a> · <a href="https://alfoqha.com/ar/work/ev-solution-jo/"><b>قراءة دراسة الحالة</b></a></p>
+</details>
+
+<details dir="rtl">
+<summary><b>Booster Icon System</b> <sub>أداة للمطوّرين، الشيفرة خاصة</sub></summary>
+<p>خط معالجة مبني بـ TypeScript يتحقق من 25,396 ملف SVG ويحزمها، موزّعةً على 4,154 اسم أيقونة وسبعة أنماط.</p>
+<ul>
+  <li>يتحقق من الملفات، ويحسّنها باستخدام SVGO، وينظّمها حسب الاسم والنمط</li>
+  <li>مخرجات ESM وCommonJS وTypeScript من مصدر واحد</li>
+</ul>
+<p dir="ltr" align="right"><code>TypeScript</code> <code>Node.js</code> <code>Next.js</code> <code>SVGO</code></p>
+<p><a href="https://alfoqha.com/ar/work/booster-icon-system/"><b>قراءة دراسة الحالة</b></a></p>
+</details>
+
+<details dir="rtl">
+<summary><b>إضافة Figma Design Intelligence</b> <sub>أداة للمطوّرين، الشيفرة خاصة</sub></summary>
+<p>إضافة لـ Figma تحوّل التصميم إلى مجلد يبني منه المطوّر أو وكيل البرمجة. وتدوّن فيه كل شاشة، والمكوّنات المشتركة، وكيف ترتبط الشاشات، وما الذي يتحرك بينها، وما تركه التصميم دون جواب.</p>
+<p>تسلّم كل واحد من ثلاثة وكلاء برمجة مجلد تصميم توضيحي واحد دون أي شيء غيره. فأعادوا بناء 18 شاشة، وفي 17 منها اختلف أقل من بكسل واحد في كل 1000 عن الأصل.</p>
+<ul>
+  <li>دليل للقارئ بالعربية أو الإنجليزية، وملفات مستقلة لوكلاء البرمجة</li>
+  <li>لا تعدّل الإضافة التصميم ولا تتصل بالشبكة</li>
+</ul>
+<p dir="ltr" align="right"><code>TypeScript</code> <code>Figma Plugin API</code></p>
+<p><sub>الشاشات تصاميم توضيحية أصلية. واختُبرت الإضافة على بديل يحاكي Figma، ولم تُشغَّل هذه النسخة داخل Figma نفسه بعد.</sub></p>
+<p><a href="https://alfoqha.com/ar/work/figma-design-intelligence/"><b>قراءة دراسة الحالة</b></a></p>
+</details>
+
+<details dir="rtl">
+<summary><b>Tickln</b> <sub>مشروع جماعي</sub></summary>
+<p>لوحة مهام مشتركة بناها فريق من شخصين. ينقل أحدهم مهمة فتنتقل على شاشات الجميع، حتى بعد انقطاع الاتصال.</p>
+<ul>
+  <li>يُحفظ كل تعديل مع حدث مرقّم، فتطلب الشاشة ما فاتها بالضبط</li>
+  <li>أدوار للمالك والمدير والعضو والمُشاهد</li>
+  <li>نقل المهام بالفأرة أو باللمس أو بلوحة المفاتيح، بالعربية والإنجليزية</li>
+</ul>
+<p dir="ltr" align="right"><code>Next.js</code> <code>React</code> <code>PostgreSQL</code> <code>Socket.IO</code></p>
+<p><sub>يعرض الفيلم النسخة الثانية، ولم تُنشر على الإنترنت بعد. والأشخاص والمهام فيه من نسج الخيال.</sub></p>
+<p><a href="https://alfoqha.com/ar/work/tickln/"><b>قراءة دراسة الحالة</b></a> · <a href="https://github.com/Not2Null/NotNullBoards"><b>مستودع الفريق</b></a></p>
+</details>
+
+<details dir="rtl">
+<summary><b>سايبر تريك</b> <sub>قيد التطوير</sub></summary>
+<p>أداة أمان للمطوّرين، هدفها مراجعة التعديلات محليًا قبل أول رفع للشيفرة. والغاية أن تصل الملاحظات الأمنية والتعديل ما زال على جهازك، مع بقاء شيفرتك الخاصة تحت سيطرتك.</p>
+<p><sub>قيد التطوير، ولم تُطلق بعد. والصورة تصوّر توضيحي بمفتاح مخترع.</sub></p>
+<p><a href="https://alfoqha.com/ar/work/cyber-trick/"><b>قراءة دراسة الحالة</b></a></p>
+</details>
+
+<br>
 
 <p dir="rtl">شيفرة أقدم يمكنك قراءتها: <a href="https://github.com/C9-Rashedalfoqha/RA-Job">RA Job Search</a> (React وExpress وMongoDB) و<a href="https://github.com/Rashedalfoqha/managementCourses">Course Management</a> (React وExpress وPostgreSQL).</p>
 
 <h2 dir="rtl">ما أعمل به</h2>
+
+<img src="assets/motion/tools.svg" width="100%" alt="الأدوات التي أعمل بها، تمرّ ببطء في سطرين. القائمة الكاملة في الأسفل.">
 
 <ul dir="rtl">
   <li><b>الواجهات:</b> TypeScript وReact وNext.js وRedux وTailwind CSS وSCSS، وتخطيطات من اليمين إلى اليسار</li>
@@ -78,3 +121,5 @@
   <li>متاح للمشاريع الحرة محددة النطاق.</li>
   <li>العربية (اللغة الأم)، التركية (بطلاقة)، الإنجليزية (مستوى عمل مهني).</li>
 </ul>
+
+<a href="mailto:rashedmohammadalfuqaha@gmail.com"><picture><source media="(max-width: 600px)" srcset="assets/motion/contact-phone-ar.png"><img src="assets/motion/contact-ar.png" width="100%" alt="أخبرني بما تعمل عليه: rashedmohammadalfuqaha@gmail.com"></picture></a>
